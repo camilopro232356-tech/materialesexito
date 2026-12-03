@@ -229,6 +229,27 @@ footer .bottom{border-top:1px solid #23262d;margin-top:40px;padding-top:22px;dis
 @keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.6);opacity:0}}
 .fab-btn svg{width:34px;height:34px}
 
+
+/* Featured products */
+.feat-prod{margin-top:70px}
+.feat-prod h3.sub{font-size:clamp(1.5rem,3vw,2.1rem);margin:10px 0 6px}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.pcard:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.pcard .ph{background:radial-gradient(circle at 50% 40%,#fff 0%,#F3F3EE 100%);aspect-ratio:1/1;display:grid;place-items:center;padding:22px;position:relative}
+.pcard .ph img{max-height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(0,0,0,.18))}
+.pcard .tag{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.pcard .tag.g{background:var(--green-d)}
+.pcard .bd{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pcard h4{font-family:Oswald;text-transform:uppercase;font-size:1.3rem;line-height:1.1}
+.pcard p{color:var(--muted);font-size:.92rem;flex:1}
+.pcard .btn{margin-top:10px;padding:12px 18px;font-size:.92rem}
+.fleet{border-radius:var(--r);overflow:hidden;grid-column:1/-1;position:relative}
+.fleet img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.fleet span{position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.65);color:#fff;font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px}
+@media (max-width:1024px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.pgrid{grid-template-columns:1fr 1fr;gap:12px}.pcard .bd{padding:14px}.pcard h4{font-size:1.05rem}.pcard p{font-size:.8rem}.pcard .btn{padding:10px 12px;font-size:.8rem}.pcard .ph{padding:12px}}
+
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
 .reveal.in{opacity:1;transform:none}
 
@@ -315,7 +336,7 @@ footer .bottom{border-top:1px solid #23262d;margin-top:40px;padding-top:22px;dis
       <a class="btn btn-ghost" href="#productos">Ver productos →</a>
     </div>
     <div class="hero-chips">
-      <span>🧱 Arena · Triturado · Ladrillo</span><span>🏗️ Cemento Oriente y Cemex</span><span>🔩 Hierro y perfilería</span><span>🚚 Vehículos propios de entrega</span>
+      <span>🧱 Arena · Triturado · Ladrillo</span><span>🏗️ Cemento Argos, Cemex, Oriente y Alion</span><span>🔩 Hierro y perfilería</span><span>🚚 Vehículos propios de entrega</span>
     </div>
   </div>
 </section>
@@ -335,7 +356,7 @@ footer .bottom{border-top:1px solid #23262d;margin-top:40px;padding-top:22px;dis
     <h2 class="sec-title reveal">Materiales para cada etapa de su obra</h2>
     <p class="sec-lead reveal">Desde la obra negra hasta los acabados. Toque cualquier categoría y cotícela directo por WhatsApp.</p>
     <div class="cats">
-      <div class="cat reveal" data-p="Cemento"><img src="img/entrega-cemento-sm.webp" alt="Cemento Cemex cargado en camión de Materiales Éxito" loading="lazy"><div class="info"><h3>Cemento</h3><p>Cementos Oriente y Cemex, gris de uso general.</p><span class="ask">Cotizar →</span></div></div>
+      <div class="cat reveal" data-p="Cemento"><img src="img/entrega-cemento-sm.webp" alt="Cemento Cemex cargado en camión de Materiales Éxito" loading="lazy"><div class="info"><h3>Cemento</h3><p>Argos, Cemex, Cementos Oriente y Alion, gris de uso general.</p><span class="ask">Cotizar →</span></div></div>
       <div class="cat reveal" data-p="Ladrillo y bloque"><img src="img/bloque-ladrillo-sm.webp" alt="Bloque de arcilla" loading="lazy"><div class="info"><h3>Ladrillo y bloque</h3><p>Bloque de arcilla y ladrillo tolete.</p><span class="ask">Cotizar →</span></div></div>
       <div class="cat reveal" data-p="Hierro y perfilería"><img src="img/perfiles-metalicos-sm.webp" alt="Perfilería metálica, varilla y tejas" loading="lazy"><div class="info"><h3>Hierro y perfilería</h3><p>Varilla, tubo cuadrado y rectangular, ángulos, perlines.</p><span class="ask">Cotizar →</span></div></div>
       <div class="cat reveal" data-p="Malla electrosoldada"><img src="img/malla-electrosoldada-sm.webp" alt="Malla electrosoldada" loading="lazy"><div class="info"><h3>Mallas</h3><p>Malla electrosoldada para placas y pisos.</p><span class="ask">Cotizar →</span></div></div>
@@ -345,6 +366,19 @@ footer .bottom{border-top:1px solid #23262d;margin-top:40px;padding-top:22px;dis
       <div class="cat reveal" data-p="Pega cerámica"><img src="img/pega-ceramica-sm.webp" alt="Pega cerámica en bultos" loading="lazy"><div class="info"><h3>Pega cerámica</h3><p>Pegantes en polvo para enchapes.</p><span class="ask">Cotizar →</span></div></div>
       <div class="cat wide reveal" data-p="Ferretería y pinturas"><img src="img/mostrador-mapei-sm.webp" alt="Ferretería con pinturas, discos y herramientas" loading="lazy"><div class="info"><h3>Ferretería y pinturas</h3><p>Pinturas Pintuland, discos de corte, herramientas, sellantes y lazos.</p><span class="ask">Cotizar →</span></div></div>
       <div class="cat wide reveal" data-p="Ladrillo tolete"><img src="img/ladrillo-tolete-sm.webp" alt="Ladrillo tolete" loading="lazy"><div class="info"><h3>Ladrillo tolete</h3><p>Ladrillo macizo para muros y fachadas.</p><span class="ask">Cotizar →</span></div></div>
+    </div>
+    <div class="feat-prod">
+      <span class="eyebrow reveal">Productos destacados</span>
+      <h3 class="sub reveal">Cemento y pegantes de las mejores marcas</h3>
+      <p class="sec-lead reveal">Manejamos varias marcas de cemento para que usted escoja la que prefiera.</p>
+      <div class="pgrid">
+      <div class="pcard reveal"><div class="ph"><span class="tag g">50 kg</span><img src="img/cemento-argos-sm.webp" alt="Cemento Argos" loading="lazy"></div><div class="bd"><h4>Cemento Argos</h4><p>Cemento gris de uso general. Cemento Verde, amigable con el planeta.</p><a class="btn btn-wa" href="https://wa.me/573206754956?text=Hola%20Materiales%20%C3%89xito%2C%20quiero%20cotizar%3A%20Cemento%20Argos%2050%20kg" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div></div>
+      <div class="pcard reveal"><div class="ph"><span class="tag">50 kg</span><img src="img/cemento-cemex-sm.webp" alt="Cemento Cemex" loading="lazy"></div><div class="bd"><h4>Cemento Cemex</h4><p>Cemento de uso general, bulto de 50 kg.</p><a class="btn btn-wa" href="https://wa.me/573206754956?text=Hola%20Materiales%20%C3%89xito%2C%20quiero%20cotizar%3A%20Cemento%20Cemex%2050%20kg" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div></div>
+      <div class="pcard reveal"><div class="ph"><span class="tag">50 kg</span><img src="img/cemento-oriente-sm.webp" alt="Cementos Oriente" loading="lazy"></div><div class="bd"><h4>Cementos Oriente</h4><p>Cemento gris de uso general. Somos distribuidores de Cementos Oriente.</p><a class="btn btn-wa" href="https://wa.me/573206754956?text=Hola%20Materiales%20%C3%89xito%2C%20quiero%20cotizar%3A%20Cementos%20Oriente%2050%20kg" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div></div>
+      <div class="pcard reveal"><div class="ph"><span class="tag">50 kg</span><img src="img/cemento-alion-sm.webp" alt="Cemento Alion" loading="lazy"></div><div class="bd"><h4>Cemento Alion</h4><p>Cemento gris de uso general de Cementos Molins Corona.</p><a class="btn btn-wa" href="https://wa.me/573206754956?text=Hola%20Materiales%20%C3%89xito%2C%20quiero%20cotizar%3A%20Cemento%20Alion%2050%20kg" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div></div>
+      <div class="pcard reveal"><div class="ph"><span class="tag g">Mapei</span><img src="img/mapeset-mapei-sm.webp" alt="Mapeset gris" loading="lazy"></div><div class="bd"><h4>Mapeset gris</h4><p>Adhesivo cementoso para cerámica en pisos y paredes, interior y exterior.</p><a class="btn btn-wa" href="https://wa.me/573206754956?text=Hola%20Materiales%20%C3%89xito%2C%20quiero%20cotizar%3A%20Mapeset%20gris%20Mapei" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div></div>
+      <div class="pcard reveal"><div class="ph"><span class="tag">Arcilla</span><img src="img/bloque-arcilla-sm.webp" alt="Bloque de arcilla" loading="lazy"></div><div class="bd"><h4>Bloque de arcilla</h4><p>Bloque de arcilla para muros y divisiones.</p><a class="btn btn-wa" href="https://wa.me/573206754956?text=Hola%20Materiales%20%C3%89xito%2C%20quiero%20cotizar%3A%20Bloque%20de%20arcilla" target="_blank" rel="noopener">Cotizar por WhatsApp</a></div></div>
+      </div>
     </div>
     <ul class="more-list reveal">
       <li>Arena de río y de pega</li><li>Triturado / gravilla</li><li>Tejas en zinc y termoacústicas</li><li>Drywall y Superboard</li>
@@ -379,13 +413,14 @@ footer .bottom{border-top:1px solid #23262d;margin-top:40px;padding-top:22px;dis
     <div class="txt reveal">
       <span class="eyebrow">Entregas</span>
       <h2 class="display" style="margin-top:12px">Su pedido <span>llega a la obra</span></h2>
-      <p>Contamos con vehículos propios para transportar cemento, arena, triturado, ladrillo y hierro. Haga su pedido por WhatsApp y coordine la entrega con nuestro equipo.</p>
+      <p>Contamos con flota propia de volquetas y camiones para transportar cemento, arena, triturado, ladrillo y hierro. Haga su pedido por WhatsApp y coordine la entrega con nuestro equipo.</p>
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
         <a class="btn btn-red" href="https://wa.me/573206866868?text=Hola%2C%20quiero%20programar%20una%20entrega%20de%20materiales" target="_blank" rel="noopener">Programar entrega</a>
         <a class="btn" style="background:#fff" href="tel:+573206754956">📞 320 675 4956</a>
       </div>
     </div>
     <div class="pics reveal">
+      <div class="fleet"><img src="img/flota-volquetas.webp" alt="Flota de volquetas y camiones de Materiales Éxito frente a la bodega" loading="lazy"><span>Nuestra flota de entregas</span></div>
       <img src="img/camiones-27-anos-sm.webp" alt="Camiones de entrega de Materiales Éxito" loading="lazy">
       <img src="img/camion-entregas-sm.webp" alt="Camión de Materiales Éxito frente al local" loading="lazy">
     </div>
@@ -536,18 +571,18 @@ document.querySelectorAll('.cat').forEach(c=>c.onclick=()=>{
 });
 
 // brands
-const brands=['Cementos Oriente','Cemex','Sika','Mapei','Pintuland','Pavco Wavin','Gerfor','Superboard','Sidoc','Fortecem','Colombit','Diaco','Dry Wall','Toptec','Herragro','Tecnosa','Mozaik','Corona','Foccis','Abracol','Trenzacol'];
+const brands=['Cementos Oriente','Argos','Cemex','Alion · Cementos Molins Corona','Sika','Mapei','Pintuland','Pavco Wavin','Gerfor','Superboard','Sidoc','Fortecem','Colombit','Diaco','Dry Wall','Toptec','Herragro','Tecnosa','Mozaik','Corona','Foccis','Abracol','Trenzacol'];
 const track=document.getElementById('track');
 track.innerHTML=[...brands,...brands].map(b=>`<span class="brand-pill">${b}</span>`).join('');
 
 // gallery
 const pics=[
- ['fachada-atardecer','Nuestra sede en la Calle 18'],['letrero-bodega','Bodega de Materiales Éxito'],['equipo-exito','Nuestro equipo'],
+ ['fachada-atardecer','Nuestra sede en la Calle 18'],['flota-volquetas','Nuestra flota de entregas'],['letrero-bodega','Bodega de Materiales Éxito'],['equipo-exito','Nuestro equipo'],
  ['perfiles-metalicos','Hierro, perfilería y tejas'],['mostrador-ferreteria','Ferretería'],['tuberia-pvc','Tubería PVC'],
  ['entrega-cemento','Despacho de cemento'],['productos-sika','Productos Sika'],['bloque-ladrillo','Bloque de arcilla'],
  ['camiones-27-anos','Flota de entregas'],['accesorios-pvc','Accesorios PVC'],['malla-electrosoldada','Malla electrosoldada'],
  ['mostrador-mapei','Pinturas y químicos Mapei'],['pega-ceramica','Pega cerámica'],['ladrillo-tolete','Ladrillo tolete'],
- ['fachada-letrero','Fachada'],['camion-entregas','Camión de entregas'],['cemento-oriente','Cementos Oriente'],['logo','Bodega de Materiales Éxito']
+ ['fachada-letrero','Fachada'],['camion-entregas','Camión de entregas'],['cemento-oriente','Cementos Oriente'],['cemento-argos','Cemento Argos'],['cemento-cemex','Cemento Cemex'],['cemento-alion','Cemento Alion'],['mapeset-mapei','Mapeset gris Mapei'],['bloque-arcilla','Bloque de arcilla'],['logo','Bodega de Materiales Éxito']
 ];
 const g=document.getElementById('gallery');
 g.innerHTML=pics.map((p,i)=>`<figure data-i="${i}"><img src="img/${p[0]}-sm.webp" alt="${p[1]}" loading="lazy"><figcaption>${p[1]}</figcaption></figure>`).join('');
