@@ -1,1 +1,0 @@
-{"rewrites":[{"source":"/img/:path*","destination":"https://camilopro232356-tech.github.io/materialesexito/img/:path*"}],"headers":[{"source":"/img/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=86400"}]}]}
